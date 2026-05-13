@@ -1,6 +1,3 @@
-[submodule "submodules/i3blocks-contrib"]
-	path = submodules/i3blocks-contrib
-	url = https://github.com/vivien/i3blocks-contrib.git
 [submodule "submodules/tmux-themepack"]
 	path = submodules/tmux-themepack
 	url = https://github.com/jimeh/tmux-themepack.git
@@ -97,3 +94,10 @@
 [submodule "submodules/pdfpc"]
 	path = submodules/pdfpc
 	url = https://github.com/pdfpc/pdfpc.git
+[submodule "submodules/i3lock-color"]
+	path = submodules/i3lock-color
+	url = https://github.com/Raymo111/i3lock-color.git
+[submodule "submodules/i3blocks-contrib"]
+	path = submodules/i3blocks-contrib
+	url = https://github.com/Futuriiiii/i3blocks-contrib.git
+	branch = master
